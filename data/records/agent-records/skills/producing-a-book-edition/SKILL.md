@@ -1,11 +1,11 @@
 ---
 name: producing-a-book-edition
-description: 'Carries a book from research to a fabricated edition: an evidence packet in the owning science section, a manuscript beside it, the manuscript lint, the Design Bible''s tokens, a digest-bound edition specification answering the founder''s request, and a fabricated edition in the MetroPlat library awaiting its proof; Offer and announcement wait for the accepted edition. Use when asked to carry a book from research to a fabricated edition: an evidence packet in the owning science section, a manuscript beside it, the manuscript lint, the Design Bible''s tokens, a digest-bound edition specification answering the founder''s request, and a fabricated edition in the MetroPlat library awaiting its proof.'
+description: "Prepare a book edition from the research records, manuscript, and production files."
 ---
 
-# Producing a book edition
+# Prepare a book edition from the research records, manuscript, and production files
 
-The phases and the record each hands to the next are set out in the engineering
+Find each phase and its output record in the engineering
 note on the book and specification publishing systems
 (`engineering-services-section/content/text/documents/articles/notes/2026/09/27/2026-09-27-note-on-the-book-and-specification-publishing-systems.md`).
 *The x402 Economy* (economics science section, 2026-09-27) is the reference run.
